@@ -1,0 +1,9 @@
+numpy
+pandas
+openpyxl
+scikit-learn==1.6.1
+lightgbm>=4.0
+catboost>=1.2
+tensorflow>=2.15
+matplotlib
+joblib
